@@ -1,0 +1,3 @@
+java.security.MessageDigest
+由于该类不是线程安全的，所以不可对其作全局或单例处理。
+使用时可作为局部变量用getInstance初始化。
